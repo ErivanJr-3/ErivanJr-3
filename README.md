@@ -97,12 +97,12 @@ Cálculo de preços
 ## Estatísticas do GitHub
 
 <div align="center">
-  <img width="60%" src="https://raw.githubusercontent.com/ErivanJr-3/ErivanJr-3/main/assets/languages-card-pt.svg" alt="Linguagens mais usadas — dados do projeto" />
+  <img width="49%" align="top" src="https://raw.githubusercontent.com/ErivanJr-3/ErivanJr-3/main/assets/languages-card-pt.svg" alt="Linguagens mais usadas — dados do projeto" />
+  <img width="49%" align="top" src="https://raw.githubusercontent.com/ErivanJr-3/ErivanJr-3/main/assets/public-stats-pt.svg" alt="Estatísticas públicas do GitHub" />
 </div>
 
 <div align="center">
-  <img width="49%" align="top" src="https://github-readme-stats.vercel.app/api?username=ErivanJr-3&amp;locale=pt-br&amp;show_icons=true&amp;include_all_commits=true&amp;rank_icon=default&amp;card_width=420&amp;bg_color=101923&amp;title_color=79A9DC&amp;text_color=D6E2EF&amp;icon_color=83B4E5&amp;border_color=30435A&amp;border_radius=10" alt="Estatísticas do GitHub" />
-  <img width="49%" align="top" src="https://streak-stats.demolab.com?user=ErivanJr-3&amp;theme=dark&amp;background=101923&amp;ring=91A7C3&amp;fire=79A9DC&amp;currStreakLabel=91A7C3&amp;border=30435A&amp;border_radius=10&amp;card_width=420&amp;locale=pt_BR" alt="Sequência de contribuições" />
+  <img width="75%" align="top" src="https://streak-stats.demolab.com?user=ErivanJr-3&amp;theme=dark&amp;background=101923&amp;ring=91A7C3&amp;fire=79A9DC&amp;currStreakLabel=91A7C3&amp;border=30435A&amp;border_radius=10&amp;card_width=420&amp;locale=pt_BR" alt="Sequência de contribuições" />
 </div>
 
 ## Contribuições
